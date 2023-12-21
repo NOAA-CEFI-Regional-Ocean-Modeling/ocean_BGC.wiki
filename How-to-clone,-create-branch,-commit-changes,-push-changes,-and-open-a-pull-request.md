@@ -58,6 +58,30 @@ git commit -m "change default value for imbalance_tolerance"
 ```console
 git push origin feature/clean_code
 ```
+
+4.1 Check your feature branch is up-to-date with the main branch before merging
+```console
+#Switch to the Main Branch:
+git checkout dev/cefi
+
+#Pull the Latest Changes:
+git pull origin dev/cefi
+
+#Switch to Your Feature Branch:
+git checkout feature/clean_code
+
+#Rebase Your Feature Branch:
+git rebase dev/cefi
+
+#Resolve Conflicts (If Any):
+#If there are conflicts, Git will pause the rebase, and you'll need to resolve the conflicts in your files. After resolving conflicts, continue the rebase:
+git rebase --continue
+
+#Push the Updated Feature Branch:
+git push origin feature/clean_code
+
+```
+
 # 5. Open a Pull Request
 You can open a pull request on Github either through the website or using the Github CLI. If you prefer the CLI:
 ```console
