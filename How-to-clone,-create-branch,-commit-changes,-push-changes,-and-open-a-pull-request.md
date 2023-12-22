@@ -59,7 +59,7 @@ git commit -m "change default value for imbalance_tolerance"
 git push origin feature/clean_code
 ```
 
-4.1 Check your feature branch is up-to-date with the main branch before merging
+## 4.1 Check your feature branch is up-to-date with the main branch before merging
 ```console
 #Switch to the Main Branch:
 git checkout dev/cefi
@@ -86,4 +86,40 @@ git push origin feature/clean_code
 You can open a pull request on Github either through the website or using the Github CLI. If you prefer the CLI:
 ```console
 gh pr create --base dev/cefi --head feature/clean_code --title "Change default value for imbalance_tolerance" --body "as titled."
+```
+
+# 6. Some additional tips
+Sometimes you may not like your changes and want to go back to a previous commit. You can follow the step-by-step guide below for different scenarios:
+
+## To Uncommit Changes Locally (without affecting remote):
+```console
+# Go to the commit you want to go back to
+git log
+git reset --hard <commit-hash>
+
+# If you've already pushed the commit to GitHub, force push to update the remote branch
+git push origin <branch-name> --force
+```
+
+## To Create a New Commit that Undoes Changes (Safe for Shared Branches):
+```console
+# Go to the commit you want to go back to
+git log
+git checkout -b new-branch-name <commit-hash>
+
+# Create a new commit that undoes the changes
+git revert <commit-hash>
+
+# Push the new branch to GitHub
+git push origin new-branch-name
+```
+
+## If You're the Only One Working on the Branch:
+```console
+# Go to the commit you want to go back to
+git log
+git reset --hard <commit-hash>
+
+# Force push to update the remote branch
+git push origin <branch-name> --force
 ```
