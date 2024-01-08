@@ -33,6 +33,9 @@ gh auth login
 Then, follow the on-screen instructions to finish the setup.
 
 # 1. Clone the Repository
+There are two ways to clone the repository: SSH authentication (require SSH keys set up) or HTTP.
+ 
+## 1.1 SSH (Require SSH keys set up first, Please check out [Section 0.0](https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/ocean_BGC/wiki/How-to-clone%2C-create-branch%2C-commit-changes%2C-push-changes%2C-and-open-a-pull-request/_edit#00--generating-ssh-key-and-add-to-your-github-account-optional) for more details.)
 ```console
 git clone git@github.com:NOAA-CEFI-Regional-Ocean-Modeling/ocean_BGC.git --recursive
 cd ocean_BGC
@@ -42,6 +45,27 @@ This should clone the `ocean_BGC` repo and show you the branch name we just clon
 ```console
 * dev/cefi
 ```
+
+## 1.2 HTTP
+```console
+git clone https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/ocean_BGC.git --recursive
+cd ocean_BGC
+git branch
+```
+Since `ocean_BGC` is a public repo, you should be able to directly clone it without any issues using HTTP URL. However, 
+If the repository requires authentication, git will prompt you for your username and password. Alternatively, you can use an access token or SSH keys for authentication, depending on the hosting platform.
+Also it is a good idea to configure `git` so that it will not ask you for your login credentials for every repository it downloads when using HTTP URL. So, if you haven’t done so already on your platform, run the following commands:
+```console
+git config --global credential.helper 'cache --timeout=3600'
+git config --global --add credential.helper 'store'
+```
+This stores your git credentials in your home directory for one hour (3600 seconds). To remove the cached credentials and disable credential caching for `git`, you can use the following commands:
+```console
+git config --global --unset-all credential.helper
+``` 
+After executing these commands, git should no longer cache your credentials, and you'll be prompted to enter your username and password (or use another authentication method) the next time you interact with a git repository that requires authentication.
+
+
 # 2. Create a Branch
 ```console
 git checkout -b feature/clean_code
