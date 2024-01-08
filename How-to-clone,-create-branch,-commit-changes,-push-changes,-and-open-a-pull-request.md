@@ -20,7 +20,7 @@ Once can follow this [instruction](https://www.inmotionhosting.com/support/serve
 
 # 0.1 Install github CLI (optional)
 While you can perform code editing using the GitHub web interface, it's beneficial to have the GitHub CLI `gh` installed on your machine if you prefer working in a terminal environment.
-Users who are interested in how to install Github CLI can follow this [instruction](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Here we will do the easiest way to just Download [release binaries](https://github.com/cli/cli/releases/latest) that match your platform.
+Users who are interested in how to install Github CLI can follow this [instruction](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Consider that users may not have the authority to install software on HPC platforms (e.g., Gaea), here we will do the easiest way to just Download [release binaries](https://github.com/cli/cli/releases/latest) that match your platform.
 
 ## Download Github CLI release binaries
 Go to this [webiste](https://github.com/cli/cli/releases/latest), and find one that match your platform. Here we will choose `GitHub CLI 2.40.1 linux amd64` as an example.
@@ -30,7 +30,27 @@ tar -zxvf gh_2.40.1_linux_amd64.tar.gz
 export PATH=/YOUR_PATH/gh_2.40.1_linux_amd64/bin:$PATH
 gh auth login
 ``` 
-Then, follow the on-screen instructions to finish the setup.
+Then, follow the on-screen instructions to finish the setup. Below are examples demonstrating how to use the Github CLI release binary on Gaea:
+```console
+Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> bash
+Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> wget https://github.com/cli/cli/releases/download/v2.40.1/gh_2.40.1_linux_amd64.tar.gz
+Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> tar -zxvf gh_2.40.1_linux_amd64.tar.gz
+export PATH=/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github/gh_2.40.1_linux_amd64/bin:$PATH
+gh auth login
+```
+Then follow the on-screen instructions, first select `GitHub.com`.
+
+Next select your preferred protocol for Git operations on this host. Here we choose `SSH`.
+
+Next it will ask the location of your SSH public key to your Github account. Normally it should be like this `$HOME/.ssh/id_rsa.pub` if you follow [Section 0.0](https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/ocean_BGC/wiki/How-to-clone%2C-create-branch%2C-commit-changes%2C-push-changes%2C-and-open-a-pull-request/_edit#00--generating-ssh-key-and-add-to-your-github-account-optional) to create your SSH public key.
+
+Next it will ask the title for your SSH key. Here we type : `Gaea`
+
+Next it will ask how would you like to authenticate GitHub CLI. Here we choose `Paste an authentication token`. Then follow the on-screen instructions to finish the final step. To test if it works ok, user can try:
+```console
+gh auth status
+```
+It should report your current active github account.
 
 # 1. Clone the Repository
 There are two ways to clone the repository: SSH authentication (require SSH keys set up) or HTTP.
