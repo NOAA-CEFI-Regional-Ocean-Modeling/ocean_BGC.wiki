@@ -35,7 +35,7 @@ Then, follow the on-screen instructions to finish the setup. Below are examples 
 Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> bash
 Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> wget https://github.com/cli/cli/releases/download/v2.40.1/gh_2.40.1_linux_amd64.tar.gz
 Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> tar -zxvf gh_2.40.1_linux_amd64.tar.gz
-export PATH=/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github/gh_2.40.1_linux_amd64/bin:$PATH
+Yi-cheng.Teng@gaea53:/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github> export PATH=/lustre/f2/dev/Yi-cheng.Teng/GFDL-MED/github/gh_2.40.1_linux_amd64/bin:$PATH
 gh auth login
 ```
 Then follow the on-screen instructions, first select `GitHub.com`.
