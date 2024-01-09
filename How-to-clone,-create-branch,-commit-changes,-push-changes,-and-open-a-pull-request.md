@@ -87,6 +87,8 @@ git config --global --unset-all credential.helper
 ``` 
 After executing these commands, git should no longer cache your credentials, and you'll be prompted to enter your username and password (or use another authentication method) the next time you interact with a git repository that requires authentication.
 
+## 1.3 Personal access token
+You can generate a Personal Access Token following the instruction [here](https://github.com/settings/tokens). We recommend users select at least the minimum required scopes: 'repo', 'read:org', 'admin:public_key'.
 
 # 2. Create a Branch
 ```console
