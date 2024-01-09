@@ -133,6 +133,12 @@ You can open a pull request on Github either through the website or using the Gi
 ```console
 gh pr create --base dev/cefi --head feature/clean_code --title "Change default value for imbalance_tolerance" --body "as titled."
 ```
+## 5.1 Open a Pull Request through web interface and comparing codes
+First in your page of repo (e.g. ocean_BGC), click Pull Requests (located at the top row), and then click `New Pull Request`
+![Screenshot from 2024-01-09 10-18-19](https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/ocean_BGC/assets/143743249/62c55c03-8871-4560-b945-dbebf6b879b0)
+
+In the next page, you can select your desired feature branch and compare it with the main branch or any other branches you are interested in. You can switch to `split` mode for better visualization, making it easier for you to compare the differences:
+![Screenshot from 2024-01-09 10-35-43](https://github.com/NOAA-CEFI-Regional-Ocean-Modeling/ocean_BGC/assets/143743249/9cba85b1-4fe5-4d53-835e-a05e54d474c6)
 
 # 6. Some additional tips
 Sometimes you may not like your changes and want to go back to a previous commit. You can follow the step-by-step guide below for different scenarios:
