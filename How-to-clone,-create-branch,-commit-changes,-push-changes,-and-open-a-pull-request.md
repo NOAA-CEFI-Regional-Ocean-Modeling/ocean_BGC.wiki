@@ -20,10 +20,10 @@ Once can follow this [instruction](https://www.inmotionhosting.com/support/serve
 
 # 0.1 Install github CLI (optional)
 While you can perform code editing using the GitHub web interface, it's beneficial to have the GitHub CLI `gh` installed on your machine if you prefer working in a terminal environment.
-Users who are interested in how to install Github CLI can follow this [instruction](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Consider that users may not have the authority to install software on HPC platforms (e.g., Gaea), here we will do the easiest way to just Download [release binaries](https://github.com/cli/cli/releases/latest) that match your platform.
+Users who are interested in how to install Github CLI can follow this [instruction](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Considering that users may not have the authority to install software on HPC platforms (e.g., Gaea), here we will do the easiest way to just Download [release binaries](https://github.com/cli/cli/releases/latest) that match your platform.
 
 ## Download Github CLI release binaries
-Go to this [webiste](https://github.com/cli/cli/releases/latest), and find one that match your platform. Here we will choose `GitHub CLI 2.40.1 linux amd64` as an example.
+Go to this [website](https://github.com/cli/cli/releases/latest), and find one that match your platform. Here we will choose `GitHub CLI 2.40.1 linux amd64` as an example.
 ```console
 wget https://github.com/cli/cli/releases/download/v2.40.1/gh_2.40.1_linux_amd64.tar.gz
 tar -zxvf gh_2.40.1_linux_amd64.tar.gz
