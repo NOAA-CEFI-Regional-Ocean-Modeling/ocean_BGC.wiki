@@ -100,6 +100,13 @@ Now you create a new local branch named `feature/clean_code` Now, you can start 
 git add generic_tracers/generic_COBALT.F90
 git commit -m "change default value for imbalance_tolerance"
 ```
+you can always redo `git add` and `git commit -m` if you've made additional changes after the initial commit. Here's how you can do it:
+```console
+# Make changes to other files
+git add generic_tracers/generic_tracer.F90
+git commit -m "change interface for cobalt 4p"
+```
+
 # 4. Push Changes to Github
 ```console
 git push origin feature/clean_code
