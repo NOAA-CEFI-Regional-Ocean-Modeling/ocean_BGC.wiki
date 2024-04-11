@@ -129,7 +129,7 @@ git checkout feature/clean_code
 git merge dev/cefi
 
 #Resolve Conflicts (If Any):
-#If there are conflicts, Git will pause the merge, and you'll need to resolve the conflicts in your files. After resolving conflicts, continue your push
+#If there are any conflicts, Git will prompt you to resolve them. Edit the conflicting files, add them to the staging area using `git add`, and then continue the merge with `git merge --continue`.
 
 #Push the Updated Feature Branch:
 git push origin feature/clean_code
