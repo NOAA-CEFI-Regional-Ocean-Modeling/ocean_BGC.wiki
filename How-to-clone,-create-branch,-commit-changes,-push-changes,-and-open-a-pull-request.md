@@ -119,18 +119,17 @@ git push origin feature/clean_code
 #Switch to the Main Branch:
 git checkout dev/cefi
 
-#Pull the Latest Changes:
+#Pull the Latest Changes from main branch:
 git pull origin dev/cefi
 
 #Switch to Your Feature Branch:
 git checkout feature/clean_code
 
-#Rebase Your Feature Branch:
-git rebase dev/cefi
+#Merge new chnages in main to Your Feature Branch:
+git merge dev/cefi
 
 #Resolve Conflicts (If Any):
-#If there are conflicts, Git will pause the rebase, and you'll need to resolve the conflicts in your files. After resolving conflicts, continue the rebase:
-git rebase --continue
+#If there are conflicts, Git will pause the merge, and you'll need to resolve the conflicts in your files. After resolving conflicts, continue your push
 
 #Push the Updated Feature Branch:
 git push origin feature/clean_code
