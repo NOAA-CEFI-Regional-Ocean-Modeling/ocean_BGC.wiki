@@ -18,6 +18,16 @@ Copy the contents of your key to your clipboard (we will need it later).
 ## Add ssh key to your Github account
 Once can follow this [instruction](https://www.inmotionhosting.com/support/server/ssh/how-to-add-ssh-keys-to-your-github-account/) to add ssh key to your github account.
 
+If you have created SSH key (id_rsa) previously, you may need to add the following to `/ncrc/home1/XX.XX/.ssh/config`:
+```
+# START GitHub SSH key
+Host github.com
+HostName github.com
+User git
+IdentityFile ~/.ssh/id_rsa_git
+# END GitHub SSH key
+```
+
 # 0.1 Install github CLI (optional)
 While you can perform code editing using the GitHub web interface, it's beneficial to have the GitHub CLI `gh` installed on your machine if you prefer working in a terminal environment.
 Users who are interested in how to install Github CLI can follow this [instruction](https://github.com/cli/cli/blob/trunk/docs/install_linux.md). Considering that users may not have the authority to install software on HPC platforms (e.g., Gaea), here we will do the easiest way to just Download [release binaries](https://github.com/cli/cli/releases/latest) that match your platform.
