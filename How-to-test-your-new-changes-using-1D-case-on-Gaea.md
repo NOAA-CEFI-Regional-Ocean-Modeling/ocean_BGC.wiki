@@ -26,17 +26,21 @@ git branch
 cd ../../builds/
 ./linux-build.bash
 ```
-This will take some time to build the MOM6-SIS2-COBALT model.
+~This will take some time to build the MOM6-SIS2-COBALT model.~
+As of June 2026, `REPRO` build times on Gaea c5 are down to about  7 minutes
 
 # 4. Download INPUT files
 ```console
 cd ../exps
-wget ftp.gfdl.noaa.gov:/pub/Yi-cheng.Teng/1d_datasets.tar.gz && tar -zxvf 1d_datasets.tar.gz && rm -rf 1d_datasets.tar.gz
+wget ftp://nomads.gfdl.noaa.gov/1/users/cefi/OM4.single_column.COBALT/data/1d_ci_datasets.tar.gz && tar -zxvf 1d_datasets.tar.gz && rm -rf 1d_datasets.tar.gz
 ```
 
 # 5. Run 1D toy case 
 ```console
 cd OM4.single_column.COBALT
+# This line selects the input file for a 2d test - copy
+# the 24hr version of this file to do a one day test
+cp input.nml_48hr input.nml
 salloc -q batch -t 10:00:00 --ntasks=1 --clusters=c5 -A cefi 
 srun -n 1 ../../builds/build/gaea-ncrc5.intel23/ocean_ice/repro/MOM6SIS2
 ```
